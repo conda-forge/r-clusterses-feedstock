@@ -3,7 +3,7 @@
 
 package:
   name: r-clusterses
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7471207e5bc70ccf320b50c9cbd1c99a565ecb7f6a481c7b64569ae1ac6f0b33
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
